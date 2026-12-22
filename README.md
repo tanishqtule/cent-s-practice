@@ -63,4 +63,3 @@ The project runs client-side and does not require a login. See [`SECURITY.md`](S
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
-

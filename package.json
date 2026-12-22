@@ -1,0 +1,10 @@
+{
+  "name": "cent-s-practice",
+  "version": "1.0.0",
+  "description": "Timed CEnT-S mocks in the 65-question format, with section practice, spaced review of mistakes and weak-topic tracking",
+  "license": "MIT",
+  "author": "Tanishq",
+  "private": true,
+  "scripts": { "test": "node --test", "check": "node --check generators.js && node --check bank.js && node --check engine.js && node --check app.js" },
+  "devDependencies": { "playwright": "^1.63.0" }
+}
